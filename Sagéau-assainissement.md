@@ -1,0 +1,7 @@
+Microstations Pyrénées-Atlantiques, Pau Biarritz (9/10)
+
+Une [Micro-station d'épuration en Gironde](https://www.sageau-assainissement.fr/assainissement/item/87-entreprise-assainissement-gironde-33) est une fosse sceptique améliorée qui intervient pour traiter les eaux usées domestiques de logements individuels ou semi-collectifs. Elle fonctionne ne manière totalement autonome et eut s’adapter à quasiment toutes les situations. Il existe en effet deux familles de microstations d’épuration, avec chacune un mode de fonctionnement propre. 
+Le premier type est la micro-station d’épuration à culture fixée, elle fonctionne selon 3 phases que sont la décantation des eaux usées, le traitement biologique et enfin la clarification. [Entreprise D'assainissement](https://entreprise-assainissement.fr) vous propose un blog sur les micro-station
+Le second type est la micro-station d’épuration à culture libre, qui elle fonctionne selon 4 phases que sont l’alimentation en eaux usées, l’aération des effluents, la décantation et enfin évacuation des eaux claires (ou eaux traitées) et le retour des boues secondaires.
+Pour faire installer une micro-station d’épuration vers Pau, Biarritz ou dans tous les Pyrénées-Atlantiques, Sagéau est le partenaire idéal. Expert de la gestion de l’eau et de l’assainissement individuel, leurs microstations sont garanties 20 ans, demandent un entretien minimum et consomment peu d’électricité. Cela les rend très rentables sur le long terme.
+
